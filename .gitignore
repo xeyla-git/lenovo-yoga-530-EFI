@@ -1,0 +1,7 @@
+# build output (rebuild with make; the tested kext is in release/)
+build/
+# MacKernelSDK: clone https://github.com/acidanthera/MacKernelSDK into vendor/MacKernelSDK-master
+vendor/
+.DS_Store
+efi-backup-*/
+efi-private/
