@@ -76,4 +76,4 @@ Then copy `build/AtherosWifi.kext` to `EFI/OC/Kexts/` (it is already listed in `
 No Wi-Fi passwords or keys are stored in this repository. The menu-bar app keeps passwords
 in the macOS login Keychain and gives the kernel only the derived key at connect time.
 Serial numbers (MLB, SystemSerialNumber, SystemUUID, ROM) are replaced with placeholders in
-every plist under `efi/`. The real values live only in the NAS backup.
+every plist under `efi/`. 
